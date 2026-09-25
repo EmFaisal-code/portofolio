@@ -1,0 +1,9 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Agent & IDE local configs
+.agents/
+.vscode/
+.idea/

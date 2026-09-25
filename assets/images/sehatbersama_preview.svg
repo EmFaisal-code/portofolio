@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="sBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071216" />
+      <stop offset="100%" stop-color="#0f1f26" />
+    </linearGradient>
+    <linearGradient id="sMedicalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#sBgGrad)" />
+
+  <circle cx="200" cy="200" r="150" fill="#10b981" opacity="0.12" filter="blur(40px)" />
+  <circle cx="600" cy="250" r="160" fill="#06b6d4" opacity="0.12" filter="blur(40px)" />
+
+  <!-- Healthcare App Window -->
+  <g transform="translate(60, 40)">
+    <rect width="680" height="370" rx="16" fill="#0c171c" stroke="rgba(255, 255, 255, 0.12)" stroke-width="1.5" />
+    <rect width="680" height="36" rx="16" fill="#11222a" />
+    <circle cx="24" cy="18" r="5" fill="#ef4444" />
+    <circle cx="40" cy="18" r="5" fill="#f59e0b" />
+    <circle cx="56" cy="18" r="5" fill="#10b981" />
+    <text x="340" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">🏥 https://sehatbersama.app</text>
+
+    <!-- Top App Navigation -->
+    <g transform="translate(20, 50)">
+      <rect x="0" y="0" width="30" height="30" rx="8" fill="url(#sMedicalGrad)" />
+      <text x="15" y="22" font-family="'Outfit', sans-serif" font-weight="900" font-size="18" fill="#ffffff" text-anchor="middle">+</text>
+      <text x="40" y="20" font-family="'Outfit', sans-serif" font-weight="800" font-size="16" fill="#ffffff">SehatBersama</text>
+
+      <!-- Search & Doctor status -->
+      <rect x="420" y="0" width="220" height="30" rx="15" fill="rgba(255,255,255,0.06)" />
+      <text x="440" y="19" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#94a3b8">🔍 Cari poli &amp; jadwal dokter...</text>
+    </g>
+
+    <!-- Main Grid Cards -->
+    <g transform="translate(20, 95)">
+      <!-- Left: Patient Vitals & Health Index -->
+      <g>
+        <rect width="300" height="215" rx="12" fill="#11222a" stroke="rgba(255,255,255,0.06)" />
+        <text x="20" y="30" font-family="'Outfit', sans-serif" font-weight="bold" font-size="13" fill="#ffffff">Rekam Medis &amp; Layanan</text>
+        <line x1="20" y1="45" x2="280" y2="45" stroke="rgba(255,255,255,0.08)" />
+
+        <!-- ECG / Pulse Line -->
+        <g transform="translate(20, 65)">
+          <path d="M 0 30 L 40 30 L 50 10 L 60 45 L 70 20 L 80 35 L 90 30 L 260 30" fill="none" stroke="#10b981" stroke-width="2.5" />
+        </g>
+
+        <!-- Stats -->
+        <g transform="translate(20, 130)">
+          <rect width="115" height="60" rx="8" fill="rgba(16, 185, 129, 0.1)" />
+          <text x="12" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#94a3b8">Detak Jantung</text>
+          <text x="12" y="46" font-family="'Outfit', sans-serif" font-weight="bold" font-size="18" fill="#10b981">72 bpm</text>
+        </g>
+        <g transform="translate(145, 130)">
+          <rect width="135" height="60" rx="8" fill="rgba(6, 182, 212, 0.1)" />
+          <text x="12" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#94a3b8">Status Tekanan</text>
+          <text x="12" y="46" font-family="'Outfit', sans-serif" font-weight="bold" font-size="18" fill="#06b6d4">120/80</text>
+        </g>
+      </g>
+
+      <!-- Right: Doctor Consultation Schedule -->
+      <g transform="translate(320, 0)">
+        <rect width="320" height="215" rx="12" fill="#11222a" stroke="rgba(255,255,255,0.06)" />
+        <text x="20" y="30" font-family="'Outfit', sans-serif" font-weight="bold" font-size="13" fill="#ffffff">Jadwal Janji Temu &amp; Dokter</text>
+        <line x1="20" y1="45" x2="300" y2="45" stroke="rgba(255,255,255,0.08)" />
+
+        <g transform="translate(20, 60)">
+          <rect width="280" height="42" rx="8" fill="rgba(255,255,255,0.04)" />
+          <circle cx="22" cy="21" r="12" fill="#06b6d4" opacity="0.3" />
+          <text x="44" y="20" font-family="'Outfit', sans-serif" font-weight="bold" font-size="11" fill="#ffffff">Poli Umum &amp; Spesialis</text>
+          <text x="44" y="33" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#94a3b8">09:00 - 15:00 • dr. Spesialis</text>
+        </g>
+
+        <g transform="translate(20, 112)">
+          <rect width="280" height="42" rx="8" fill="rgba(255,255,255,0.04)" />
+          <circle cx="22" cy="21" r="12" fill="#10b981" opacity="0.3" />
+          <text x="44" y="20" font-family="'Outfit', sans-serif" font-weight="bold" font-size="11" fill="#ffffff">Layanan Farmasi &amp; Resep</text>
+          <text x="44" y="33" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#94a3b8">Pengambilan Obat Terintegrasi</text>
+        </g>
+
+        <!-- Tech tags -->
+        <g transform="translate(20, 175)">
+          <rect width="85" height="22" rx="6" fill="rgba(239, 68, 68, 0.2)" />
+          <text x="42" y="15" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="bold" fill="#f87171" text-anchor="middle">CodeIgniter 4</text>
+
+          <rect x="95" y="0" width="55" height="22" rx="6" fill="rgba(59, 130, 246, 0.2)" />
+          <text x="122" y="15" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="bold" fill="#60a5fa" text-anchor="middle">PHP</text>
+
+          <rect x="160" y="0" width="60" height="22" rx="6" fill="rgba(16, 185, 129, 0.2)" />
+          <text x="190" y="15" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="bold" fill="#34d399" text-anchor="middle">MySQL</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

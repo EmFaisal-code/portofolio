@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b14" />
+      <stop offset="100%" stop-color="#141726" />
+    </linearGradient>
+    <linearGradient id="pGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2d20" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#pBgGrad)" />
+
+  <!-- Ambient Light -->
+  <circle cx="400" cy="225" r="180" fill="#6366f1" opacity="0.1" filter="blur(40px)" />
+
+  <!-- Desktop Browser Window Frame -->
+  <g transform="translate(60, 40)">
+    <!-- Window Outer -->
+    <rect width="680" height="370" rx="16" fill="#111422" stroke="rgba(255, 255, 255, 0.12)" stroke-width="1.5" />
+    <!-- Window Bar -->
+    <rect width="680" height="36" rx="16" fill="#181c2e" />
+    <circle cx="24" cy="18" r="5" fill="#ef4444" />
+    <circle cx="40" cy="18" r="5" fill="#f59e0b" />
+    <circle cx="56" cy="18" r="5" fill="#10b981" />
+    <rect x="180" y="8" width="320" height="20" rx="10" fill="#0d0f1a" />
+    <text x="340" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">🔒 https://pixora-dashboard.app</text>
+
+    <!-- Sidebar Inside App -->
+    <rect x="0" y="36" width="130" height="334" fill="#0d0f1a" />
+    <text x="20" y="70" font-family="'Outfit', sans-serif" font-weight="900" font-size="14" fill="#ffffff">Pixora<tspan fill="#ff2d20">.</tspan></text>
+    <rect x="12" y="90" width="106" height="26" rx="6" fill="rgba(255, 45, 32, 0.15)" />
+    <text x="26" y="107" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="bold" fill="#ff4438">📊 Dashboard</text>
+    <text x="26" y="137" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#94a3b8">📁 Media Manager</text>
+    <text x="26" y="167" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#94a3b8">👥 User Access</text>
+    <text x="26" y="197" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#94a3b8">⚙️ Settings</text>
+
+    <!-- Main Content Area -->
+    <g transform="translate(145, 50)">
+      <!-- Metric Cards -->
+      <g>
+        <rect x="0" y="0" width="160" height="65" rx="10" fill="#171b2e" stroke="rgba(255,255,255,0.06)" />
+        <text x="14" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#94a3b8">Total Uploads</text>
+        <text x="14" y="48" font-family="'Outfit', sans-serif" font-weight="bold" font-size="18" fill="#ffffff">12,840</text>
+        <text x="110" y="48" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#10b981">+18.2%</text>
+      </g>
+      <g transform="translate(175, 0)">
+        <rect x="0" y="0" width="160" height="65" rx="10" fill="#171b2e" stroke="rgba(255,255,255,0.06)" />
+        <text x="14" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#94a3b8">Active Storage</text>
+        <text x="14" y="48" font-family="'Outfit', sans-serif" font-weight="bold" font-size="18" fill="#38bdf8">148.5 GB</text>
+      </g>
+      <g transform="translate(350, 0)">
+        <rect x="0" y="0" width="160" height="65" rx="10" fill="#171b2e" stroke="rgba(255,255,255,0.06)" />
+        <text x="14" y="22" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="#94a3b8">API Requests</text>
+        <text x="14" y="48" font-family="'Outfit', sans-serif" font-weight="bold" font-size="18" fill="#a855f7">94.2k</text>
+      </g>
+
+      <!-- Chart Graphic -->
+      <g transform="translate(0, 80)">
+        <rect x="0" y="0" width="510" height="150" rx="10" fill="#171b2e" stroke="rgba(255,255,255,0.06)" />
+        <text x="16" y="24" font-family="'Outfit', sans-serif" font-weight="bold" font-size="12" fill="#ffffff">Traffic &amp; Conversion Analytics</text>
+        <!-- Chart Curve Line -->
+        <path d="M 20 120 Q 90 60, 160 90 T 300 40 T 430 70 T 490 30" fill="none" stroke="url(#pGlow)" stroke-width="3" />
+        <path d="M 20 120 Q 90 60, 160 90 T 300 40 T 430 70 T 490 30 L 490 135 L 20 135 Z" fill="url(#pGlow)" opacity="0.12" />
+      </g>
+
+      <!-- Badges Stack -->
+      <g transform="translate(0, 245)">
+        <rect x="0" y="0" width="60" height="20" rx="6" fill="#ff2d20" opacity="0.2" />
+        <text x="30" y="14" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="9" fill="#ff4438" text-anchor="middle">Laravel</text>
+
+        <rect x="70" y="0" width="60" height="20" rx="6" fill="#38bdf8" opacity="0.2" />
+        <text x="100" y="14" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="9" fill="#38bdf8" text-anchor="middle">MySQL</text>
+
+        <rect x="140" y="0" width="60" height="20" rx="6" fill="#6366f1" opacity="0.2" />
+        <text x="170" y="14" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="9" fill="#818cf8" text-anchor="middle">Blade</text>
+      </g>
+    </g>
+  </g>
+</svg>

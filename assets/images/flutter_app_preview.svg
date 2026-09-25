@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14" />
+      <stop offset="100%" stop-color="#10192e" />
+    </linearGradient>
+    <linearGradient id="flutterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02569B" />
+      <stop offset="50%" stop-color="#0175C2" />
+      <stop offset="100%" stop-color="#13B9FD" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#fBgGrad)" />
+  <circle cx="300" cy="225" r="160" fill="#0175C2" opacity="0.15" filter="blur(40px)" />
+
+  <!-- Central Flutter Smartphone Mockup -->
+  <g transform="translate(180, 25)">
+    <rect x="-5" y="-5" width="250" height="410" rx="36" fill="rgba(0,0,0,0.5)" />
+    <rect x="0" y="0" width="240" height="400" rx="32" fill="#171d30" stroke="rgba(255, 255, 255, 0.15)" stroke-width="2" />
+    <rect x="8" y="8" width="224" height="384" rx="26" fill="#0a0f1c" />
+
+    <!-- Camera Punch Hole -->
+    <circle cx="120" cy="22" r="5" fill="#000000" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+
+    <!-- App Header -->
+    <g transform="translate(18, 40)">
+      <text x="0" y="16" font-family="'Outfit', sans-serif" font-weight="800" font-size="15" fill="#ffffff">Flutter Mobile App</text>
+      <!-- Flutter Icon -->
+      <polygon points="180,6 195,6 175,26 160,26" fill="#02569B" />
+      <polygon points="185,16 195,16 180,31 170,31" fill="#0175C2" />
+      <polygon points="170,31 180,31 190,41 180,41" fill="#13B9FD" />
+    </g>
+
+    <!-- Content Cards on Smartphone -->
+    <g transform="translate(18, 75)">
+      <rect width="204" height="90" rx="14" fill="url(#flutterGrad)" />
+      <text x="14" y="28" font-family="'Outfit', sans-serif" font-weight="bold" font-size="12" fill="#ffffff">Cross-Platform UI</text>
+      <text x="14" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" fill="rgba(255,255,255,0.85)">High Performance 60FPS</text>
+      <rect x="14" y="58" width="80" height="20" rx="10" fill="rgba(255,255,255,0.2)" />
+      <text x="54" y="71" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="8" fill="#ffffff" text-anchor="middle">Explore</text>
+    </g>
+
+    <!-- List Items -->
+    <g transform="translate(18, 180)">
+      <rect width="204" height="48" rx="10" fill="#131b2e" stroke="rgba(255,255,255,0.06)" />
+      <circle cx="24" cy="24" r="12" fill="#0175C2" opacity="0.3" />
+      <text x="46" y="22" font-family="'Outfit', sans-serif" font-weight="bold" font-size="11" fill="#ffffff">Interactive State Flow</text>
+      <text x="46" y="34" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" fill="#94a3b8">Provider &amp; Riverpod state</text>
+    </g>
+
+    <g transform="translate(18, 238)">
+      <rect width="204" height="48" rx="10" fill="#131b2e" stroke="rgba(255,255,255,0.06)" />
+      <circle cx="24" cy="24" r="12" fill="#10b981" opacity="0.3" />
+      <text x="46" y="22" font-family="'Outfit', sans-serif" font-weight="bold" font-size="11" fill="#ffffff">RESTful API Integration</text>
+      <text x="46" y="34" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" fill="#94a3b8">JSON serializing &amp; SQLite</text>
+    </g>
+
+    <g transform="translate(18, 296)">
+      <rect width="204" height="48" rx="10" fill="#131b2e" stroke="rgba(255,255,255,0.06)" />
+      <circle cx="24" cy="24" r="12" fill="#a855f7" opacity="0.3" />
+      <text x="46" y="22" font-family="'Outfit', sans-serif" font-weight="bold" font-size="11" fill="#ffffff">Adaptive Layouts</text>
+      <text x="46" y="34" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" fill="#94a3b8">Android &amp; iOS support</text>
+    </g>
+  </g>
+
+  <!-- Right Side Callout -->
+  <g transform="translate(460, 90)">
+    <rect x="0" y="0" width="160" height="28" rx="14" fill="rgba(1, 117, 194, 0.15)" stroke="rgba(1, 117, 194, 0.4)" stroke-width="1" />
+    <text x="80" y="18" font-family="'Outfit', sans-serif" font-weight="bold" font-size="11" fill="#38bdf8" text-anchor="middle">CROSS-PLATFORM APP</text>
+
+    <text x="0" y="65" font-family="'Outfit', sans-serif" font-weight="900" font-size="28" fill="#ffffff">Flutter &amp; Dart Apps</text>
+    <text x="0" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" fill="#cbd5e1">Pengembangan Mobile Multiplatform</text>
+
+    <g transform="translate(0, 120)">
+      <rect width="290" height="60" rx="12" fill="rgba(22, 26, 42, 0.7)" stroke="rgba(255, 255, 255, 0.08)" />
+      <text x="18" y="26" font-family="'Outfit', sans-serif" font-weight="bold" font-size="13" fill="#ffffff">UAS PAPK &amp; Tugas Flutter</text>
+      <text x="18" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" fill="#94a3b8">Koleksi aplikasi mobile dengan widget kustom &amp; API</text>
+    </g>
+
+    <g transform="translate(0, 200)">
+      <rect x="0" y="0" width="65" height="24" rx="12" fill="rgba(255,255,255,0.06)" />
+      <text x="32" y="16" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="bold" fill="#38bdf8" text-anchor="middle">Flutter</text>
+
+      <rect x="75" y="0" width="60" height="24" rx="12" fill="rgba(255,255,255,0.06)" />
+      <text x="105" y="16" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="bold" fill="#38bdf8" text-anchor="middle">Dart</text>
+
+      <rect x="145" y="0" width="60" height="24" rx="12" fill="rgba(255,255,255,0.06)" />
+      <text x="175" y="16" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="bold" fill="#38bdf8" text-anchor="middle">Mobile</text>
+    </g>
+  </g>
+</svg>
