@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Faisal | Junior Software Developer (PHP, Android &amp; Creative Tooling)</title>
-  <meta name="description" content="Portofolio Faisal, Junior Software Developer &amp; Fresh Graduate dengan fokus pada ekosistem web PHP (Laravel &amp; CodeIgniter), aplikasi Android native (Java), serta otomasi tools kreatif After Effects.">
-  <meta name="keywords" content="Junior Software Developer, PHP Developer, Laravel, CodeIgniter, Android Java, Room DB, After Effects Extension, MySQL, Fresh Graduate">
-  <meta name="author" content="Faisal">
+  <title>Muhamad Faisal | Software Developer (Web, Desktop &amp; Android)</title>
+  <meta name="description" content="Portofolio Muhamad Faisal, lulusan Ilmu Komputer yang membangun aplikasi web PHP (Laravel &amp; CodeIgniter 4), aplikasi desktop dan ekstensi berbasis Rust, serta aplikasi Android native (Java).">
+  <meta name="keywords" content="Junior Software Developer, PHP, Laravel, CodeIgniter 4, Rust, Tauri, Android Java, Room DB, After Effects Extension, MySQL, Fresh Graduate">
+  <meta name="author" content="Muhamad Faisal">
 
   <!-- Open Graph / Social Media Meta -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Faisal | Junior Software Developer Portfolio">
-  <meta property="og:description" content="Karya, aplikasi, dan eksplorasi rekayasa perangkat lunak oleh Faisal.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80">
-  <meta name="theme-color" content="#09090b">
+  <meta property="og:title" content="Muhamad Faisal | Software Developer Portfolio">
+  <meta property="og:description" content="Kumpulan proyek web, aplikasi desktop Rust, ekstensi After Effects, dan Android oleh Muhamad Faisal.">
+  <meta property="og:image" content="assets/Schwi v2 - Tools & Workflow Grid.png">
+  <meta name="theme-color" content="#08090c">
 
-  <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+  <!-- Favicon (Pure Yellow on Obsidian) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2216%22 fill=%22%2308090c%22/><text x=%2250%25%22 y=%2268%25%22 text-anchor=%22middle%22 font-family=%22monospace%22 font-weight=%22800%22 font-size=%2254%22 fill=%22%23facc15%22>MF</text></svg>">
 
-  <!-- Google Fonts: JetBrains Mono, Outfit, Plus Jakarta Sans -->
+  <!-- Google Fonts: Bricolage Grotesque, Plus Jakarta Sans, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -31,490 +31,464 @@
   <link rel="stylesheet" href="css/animations.css">
 </head>
 <body>
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
 
-  <!-- Navigation Bar -->
-  <header>
-    <nav class="navbar" id="navbar">
-      <a href="#hero" class="nav-brand" aria-label="Home">
-        <div class="brand-badge">F</div>
-        <span>Faisal</span>
-        <span class="brand-role">/ developer</span>
+  <!-- Full-Width Architectural Header -->
+  <header class="site-header" id="navbar">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="header-inner">
+      <a href="#hero" class="brand-link" aria-label="Beranda Muhamad Faisal">
+        <span class="brand-mark" aria-hidden="true">MF</span>
+        <span class="brand-text">faisal<span class="brand-dot">.dev</span></span>
       </a>
 
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#about" class="nav-link" data-i18n="nav_about">Tentang</a></li>
-        <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Keahlian</a></li>
-        <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Proyek</a></li>
-        <li><a href="#experience" class="nav-link" data-i18n="nav_experience">Pengalaman</a></li>
-        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Kontak</a></li>
-      </ul>
+      <nav class="main-nav" id="nav-links" aria-label="Navigasi Utama">
+        <a href="#projects" class="nav-link"><span class="nav-idx">01</span> <span data-i18n="nav_projects">Proyek</span></a>
+        <a href="#skills" class="nav-link"><span class="nav-idx">02</span> <span data-i18n="nav_skills">Keahlian</span></a>
+        <a href="#about" class="nav-link"><span class="nav-idx">03</span> <span data-i18n="nav_about">Tentang</span></a>
+        <a href="#contact" class="nav-link"><span class="nav-idx">04</span> <span data-i18n="nav_contact">Kontak</span></a>
+      </nav>
 
-      <div class="nav-actions">
-        <!-- Language Switcher -->
-        <div class="lang-switch" aria-label="Language selector">
-          <button class="lang-btn active" data-lang="id" aria-label="Bahasa Indonesia">ID</button>
-          <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Pilih Bahasa">
+          <button type="button" class="lang-btn active" data-lang="id">ID</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
         </div>
 
-        <a href="cv.html" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.45rem 1rem; font-size: 0.825rem;">
-          <i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="nav_resume">Unduh CV</span>
+        <a href="cv.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+          <span data-i18n="nav_resume">Unduh CV</span>
         </a>
 
-        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
-          <i class="fa-solid fa-bars"></i>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
         </button>
       </div>
-    </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- ==========================================================================
-         HERO SECTION (CLEAN EDITORIAL, NO AI-SLOP DOTS/PILLS)
-         ========================================================================== -->
-    <section class="section hero-section" id="hero">
+  <main id="main-content">
+    <!-- ========================================================================
+         HERO: EDITORIAL HEADLINE + INTERACTIVE PRODUCT SHOWCASE
+         ======================================================================== -->
+    <section class="hero-stage" id="hero">
       <div class="container">
-        <div class="hero-grid">
-          
-          <!-- Hero Text & CTA -->
-          <div class="hero-content">
-            <div class="hero-eyebrow" data-i18n="hero_badge">
-              Junior Software Developer &bull; Fresh Graduate
-            </div>
+        <!-- Editorial Metadata Strip (No decorative pulse dot or eyebrow pill) -->
+        <div class="hero-top-bar hero-anim-1">
+          <span class="hero-meta-text" data-i18n="hero_badge">Junior Software Developer &bull; Lulusan Ilmu Komputer</span>
+          <span class="hero-meta-text" data-i18n="hero_meta_loc">Pasar Minggu, Jakarta Selatan</span>
+        </div>
 
-            <h1 class="hero-title" data-i18n="hero_greeting">
-              Faisal, Software Developer.
-            </h1>
+        <!-- Display Heading -->
+        <div class="hero-headline-wrap">
+          <h1 class="hero-display">
+            <span class="line-mask"><span class="line-inner hero-anim-2" data-i18n="hero_line_1">Muhamad Faisal</span></span>
+            <span class="line-mask"><span class="line-inner hero-display-muted hero-anim-3" data-i18n="hero_line_2">Software Developer<span class="accent-dot">.</span></span></span>
+          </h1>
+        </div>
 
-            <div class="hero-typed-wrapper">
-              <span style="color: var(--text-muted);">$</span>
-              <span id="typed-role">PHP & Web Developer (Laravel / CI4)</span>
-              <span class="typed-cursor">_</span>
-            </div>
-
-            <p class="hero-bio" data-i18n="hero_bio">
-              Lulusan baru Ilmu Komputer yang berfokus pada pengembangan web & backend berbasis PHP (Laravel & CodeIgniter), aplikasi Android native (Java & Room DB), serta otomasi tools After Effects bertenaga AI.
+        <!-- Split Summary + Actions -->
+        <div class="hero-intro-grid hero-anim-4">
+          <div class="hero-pitch-col">
+            <p class="hero-focus-line" data-i18n="hero_focus_line">Web PHP (Laravel &amp; CI4) &bull; Aplikasi Desktop (Rust &amp; Tauri v2) &bull; Ekstensi Adobe CEP &amp; Chrome &bull; Android Java</p>
+            <p class="hero-lead" data-i18n="hero_bio">
+              Lulusan Ilmu Komputer STTI NIIT I-Tech yang membangun aplikasi web PHP (Laravel &amp; CodeIgniter 4), aplikasi desktop dan ekstensi kreatif berbasis Rust, serta aplikasi Android dengan Java.
             </p>
+          </div>
 
-            <div class="hero-ctas">
-              <a href="#projects" class="btn btn-primary">
-                <span data-i18n="hero_btn_projects">Lihat Karya Proyek</span>
-                <i class="fa-solid fa-arrow-right"></i>
+          <div class="hero-actions-col">
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary btn-lg">
+                <span data-i18n="hero_btn_projects">Lihat Proyek</span>
               </a>
-              <a href="#contact" class="btn btn-secondary">
+              <a href="#contact" class="btn btn-outline btn-lg">
                 <span data-i18n="hero_btn_contact">Hubungi Saya</span>
               </a>
-              <div style="display: flex; gap: 0.4rem;">
-                <a href="https://github.com/EmFaisal-code" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="GitHub Profile">
-                  <i class="fa-brands fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/em-faisal/" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="LinkedIn Profile">
-                  <i class="fa-brands fa-linkedin-in"></i>
-                </a>
-              </div>
             </div>
-
-            <!-- Factual Attributes Row -->
-            <div class="hero-meta-row">
-              <span class="hero-meta-item">
-                <i class="fa-solid fa-graduation-cap"></i> <span data-i18n="hero_meta_grad">Fresh Graduate Ilmu Komputer</span>
-              </span>
-              <span class="hero-meta-item">
-                <i class="fa-solid fa-code"></i> <span data-i18n="hero_meta_stack">PHP & Android Native</span>
-              </span>
-              <span class="hero-meta-item">
-                <i class="fa-solid fa-location-dot"></i> <span data-i18n="hero_meta_loc">Pasar Minggu, Jakarta Selatan</span>
-              </span>
+            <div class="hero-links-row">
+              <a href="https://github.com/EmFaisal-code" target="_blank" rel="noopener noreferrer" class="text-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/em-faisal/" target="_blank" rel="noopener noreferrer" class="text-link">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> <span>LinkedIn</span>
+              </a>
+              <a href="cv.html" target="_blank" rel="noopener noreferrer" class="text-link">
+                <i class="fa-regular fa-file-pdf" aria-hidden="true"></i> <span data-i18n="hero_cv_pill">CV ATS</span>
+              </a>
             </div>
           </div>
-
-          <!-- Hero Architecture Console (Workstation Spec) -->
-          <div class="hero-terminal reveal reveal-delay-1">
-            <div class="terminal-header">
-              <div class="terminal-dots">
-                <span class="terminal-dot"></span>
-                <span class="terminal-dot"></span>
-                <span class="terminal-dot"></span>
-              </div>
-              <span class="terminal-title">faisal@workstation: ~/overview</span>
-              <span style="width: 20px;"></span>
-            </div>
-            <div class="terminal-body">
-              <div class="terminal-row">
-                <span class="terminal-label">DEVELOPER:</span>
-                <span class="terminal-val-highlight">Faisal</span>
-              </div>
-              <div class="terminal-row">
-                <span class="terminal-label">LEVEL:</span>
-                <span class="terminal-val" data-i18n="term_level">Junior Software Developer (Fresh Graduate)</span>
-              </div>
-              <div class="terminal-row">
-                <span class="terminal-label">CORE_FOCUS:</span>
-                <span class="terminal-val" data-i18n="term_focus">PHP (Laravel & CI4), Android Native, Creative AI Tooling</span>
-              </div>
-              <div class="terminal-row">
-                <span class="terminal-label">LATEST_SHIPS:</span>
-                <span class="terminal-val">Education Malaysia (Embassy), Schwi (Payhip), Pixora</span>
-              </div>
-              <div class="terminal-row">
-                <span class="terminal-label">TECH_STACK:</span>
-                <span class="terminal-val">PHP, MySQL, Java, Room DB, Python, JavaScript, Tailwind</span>
-              </div>
-              <div class="terminal-row" style="margin-top: 1rem; color: var(--text-muted);">
-                <span data-i18n="term_status">> status: lulus sidang • siap berkontribusi di industri</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         ABOUT & ENGINEERING PRINCIPLES
-         ========================================================================== -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <i class="fa-solid fa-graduation-cap"></i>
-            <span data-i18n="about_tag">Tentang & Perjalanan Belajar</span>
-          </div>
-          <h2 class="section-title" data-i18n="about_title">Menempa Fondasi Rekayasa Perangkat Lunak</h2>
-          <p class="section-desc" data-i18n="about_desc">
-            Perjalanan perkuliahan dari awal mengenal pemrograman hingga mampu merancang solusi perangkat lunak nyata dan berdaya guna.
-          </p>
         </div>
 
-        <div class="bento-grid">
-          <!-- Bento Card 1: Main Story -->
-          <div class="glass-card bento-card bento-col-8 reveal">
-            <div>
-              <div class="bento-header">
-                <div class="bento-icon">
-                  <i class="fa-solid fa-code"></i>
-                </div>
-                <div>
-                  <h3 data-i18n="bento_bio_title">Pengembangan & Filosofi Belajar</h3>
-                  <span style="color: var(--text-muted); font-size: 0.8rem; font-family: var(--font-mono);">Hands-on Implementation</span>
-                </div>
-              </div>
-              <p data-i18n="bento_bio_p">
-                Saya adalah lulusan baru Ilmu Komputer yang telah menyelesaikan sidang sarjana dan bersiap untuk wisuda. Saya berfokus mendalami software development praktis di level Junior Developer dengan fondasi yang kuat pada ekosistem PHP (Laravel & CodeIgniter), aplikasi Android native (Java & Room DB), dan otomasi tools kreatif After Effects bertenaga AI.
-              </p>
-            </div>
-
-            <div class="tags-cloud">
-              <span class="tech-tag">Fresh Graduate</span>
-              <span class="tech-tag">PHP Ecosystem</span>
-              <span class="tech-tag">Android Native</span>
-              <span class="tech-tag">Creative Automation</span>
-              <span class="tech-tag">Continuous Learner</span>
-            </div>
+        <!-- Interactive Live Product Showcase (Real Shipped Software UI, No Fake OS Chrome) -->
+        <div class="showcase-deck hero-anim-5" id="hero-showcase">
+          <div class="showcase-bar">
+            <span class="showcase-label" id="showcase-chrome-label">SCHWI V2 / AFTER EFFECTS EXTENSION + RUST</span>
+            <button type="button" class="btn btn-outline btn-sm" id="showcase-open-modal" data-project-id="proj-schwi">
+              <span data-i18n="showcase_inspect">Buka Detail Proyek</span>
+            </button>
           </div>
 
-          <!-- Bento Card 2: Live Status -->
-          <div class="glass-card bento-card bento-col-4 reveal reveal-delay-1">
-            <div>
-              <div class="bento-header">
-                <div class="bento-icon">
-                  <i class="fa-solid fa-briefcase"></i>
-                </div>
-                <div>
-                  <h3 data-i18n="bento_status_title">Ketersediaan Karir</h3>
-                  <span style="color: var(--text-muted); font-size: 0.8rem; font-family: var(--font-mono);">Ready for Opportunities</span>
-                </div>
-              </div>
-              <p style="color: var(--text-secondary); font-size: 0.9rem;" data-i18n="bento_status_p">
-                Siap berkontribusi secara profesional untuk posisi Junior Developer, Web/Backend Engineer (PHP), Android Developer, atau proyek lepas (freelance).
-              </p>
-            </div>
+          <div class="showcase-stage">
+            <button type="button" class="showcase-visual" id="showcase-visual-trigger" aria-label="Buka detail proyek yang sedang ditampilkan">
+              <img src="assets/Schwi v2 - Tools & Workflow Grid.png" alt="Pratinjau antarmuka Schwi v2" id="showcase-main-img" width="1280" height="720" fetchpriority="high">
+            </button>
 
-            <div style="margin-top: 1rem; font-size: 0.825rem; font-family: var(--font-mono); color: var(--text-secondary);">
-              <span data-i18n="bento_status_val">> Terbuka untuk Posisi Junior & Entry-Level</span>
-            </div>
-          </div>
+            <div class="showcase-rail" role="tablist" aria-label="Pilih proyek unggulan">
+              <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-showcase-id="proj-schwi">
+                <span class="tab-num">01</span>
+                <span class="tab-meta">
+                  <strong>Schwi v2</strong>
+                  <small data-i18n="tab_schwi_sub">After Effects &amp; AI Lokal</small>
+                </span>
+              </button>
 
-          <!-- Bento Card 3: Core Values -->
-          <div class="glass-card bento-card bento-col-4 reveal">
-            <div>
-              <div class="bento-header">
-                <div class="bento-icon">
-                  <i class="fa-solid fa-shield-halved"></i>
-                </div>
-                <h3 data-i18n="bento_core_title">Prinsip & Nilai Kerja</h3>
-              </div>
-              <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.65rem;">
-                <li style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.875rem; color: var(--text-secondary);">
-                  <i class="fa-solid fa-check" style="color: var(--text-muted);"></i> <span data-i18n="bento_value_1">Kejujuran Teknis & Disiplin Kode</span>
-                </li>
-                <li style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.875rem; color: var(--text-secondary);">
-                  <i class="fa-solid fa-check" style="color: var(--text-muted);"></i> <span data-i18n="bento_value_2">Antusiasme Tinggi Belajar Hal Baru</span>
-                </li>
-                <li style="display: flex; align-items: center; gap: 0.6rem; font-size: 0.875rem; color: var(--text-secondary);">
-                  <i class="fa-solid fa-check" style="color: var(--text-muted);"></i> <span data-i18n="bento_value_3">Kode Bersih & Terstruktur</span>
-                </li>
-              </ul>
-            </div>
-          </div>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-id="proj-kurv">
+                <span class="tab-num">02</span>
+                <span class="tab-meta">
+                  <strong>Kurv</strong>
+                  <small data-i18n="tab_kurv_sub">Rust Curve Editor</small>
+                </span>
+              </button>
 
-          <!-- Bento Card 4: Tech Ecosystem -->
-          <div class="glass-card bento-card bento-col-8 reveal reveal-delay-1">
-            <div class="bento-header">
-              <div class="bento-icon">
-                <i class="fa-solid fa-cubes"></i>
-              </div>
-              <div>
-                <h3 data-i18n="bento_stack_title">Fondasi Pengembangan & Tooling</h3>
-                <span style="color: var(--text-muted); font-size: 0.8rem; font-family: var(--font-mono);">Development Workflow</span>
-              </div>
-            </div>
-            <p data-i18n="bento_stack_desc">
-              Menerapkan alur pengembangan yang rapi dan terorganisir menggunakan Git & GitHub untuk version control, arsitektur MVC yang modular pada PHP, serta Postman untuk pengujian REST API.
-            </p>
-            <div class="tags-cloud">
-              <span class="tech-tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
-              <span class="tech-tag"><i class="fa-solid fa-layer-group"></i> MVC Pattern</span>
-              <span class="tech-tag"><i class="fa-solid fa-database"></i> MySQL Relational</span>
-              <span class="tech-tag"><i class="fa-solid fa-vial"></i> Postman API</span>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-id="proj-motiq">
+                <span class="tab-num">03</span>
+                <span class="tab-meta">
+                  <strong>Motiq</strong>
+                  <small data-i18n="tab_motiq_sub">AI Video 300 FPS &amp; 4K Cutter</small>
+                </span>
+              </button>
+
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-id="proj-studiodownload">
+                <span class="tab-num">04</span>
+                <span class="tab-meta">
+                  <strong>Studio Download</strong>
+                  <small data-i18n="tab_sd_sub">Rust Tauri Media Engine</small>
+                </span>
+              </button>
+
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-showcase-id="proj-educationmalaysia">
+                <span class="tab-num">05</span>
+                <span class="tab-meta">
+                  <strong>Education Malaysia</strong>
+                  <small data-i18n="tab_em_sub">Portal Web Kedutaan</small>
+                </span>
+              </button>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==========================================================================
-         TECHNICAL MATRIX / SKILLS (FOCUSED DOMAINS)
-         ========================================================================== -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <i class="fa-solid fa-layer-group"></i>
-            <span data-i18n="skills_tag">Technical Matrix</span>
-          </div>
-          <h2 class="section-title" data-i18n="skills_title">Keahlian & Teknologi</h2>
-          <p class="section-desc" data-i18n="skills_desc">
-            Teknologi yang saya kuasai dan implementasikan secara langsung dalam pembangunan proyek nyata.
-          </p>
-        </div>
-
-        <div class="skills-grid">
-          <!-- Domain 1: PHP & Web Application Development -->
-          <div class="glass-card skill-card reveal">
-            <div>
-              <div class="skill-top">
-                <div class="skill-icon-wrapper">
-                  <i class="fa-brands fa-php"></i>
-                </div>
-                <div class="skill-info">
-                  <h4>PHP & Web Development</h4>
-                  <span class="skill-domain">Backend & Web Architecture</span>
-                </div>
-              </div>
-              <p class="skill-desc" data-i18n="skill_1_desc">Pengembangan aplikasi web berbasis PHP dengan arsitektur MVC (Laravel & CodeIgniter 4), perancangan REST API, autentikasi session/token, dan styling antarmuka modern yang responsif.</p>
-            </div>
-            <div class="skill-chips">
-              <span class="tech-tag">PHP</span>
-              <span class="tech-tag">Laravel</span>
-              <span class="tech-tag">CodeIgniter 4</span>
-              <span class="tech-tag">MySQL</span>
-              <span class="tech-tag">TailwindCSS</span>
-              <span class="tech-tag">Bootstrap</span>
-              <span class="tech-tag">HTML5 / CSS3</span>
-            </div>
-          </div>
-
-          <!-- Domain 2: Desktop Tooling & Creative AI -->
-          <div class="glass-card skill-card reveal reveal-delay-1">
-            <div>
-              <div class="skill-top">
-                <div class="skill-icon-wrapper">
-                  <i class="fa-solid fa-wand-magic-sparkles"></i>
-                </div>
-                <div class="skill-info">
-                  <h4>Desktop Tooling & Creative AI</h4>
-                  <span class="skill-domain">After Effects & AI Inference</span>
-                </div>
-              </div>
-              <p class="skill-desc" data-i18n="skill_2_desc">Pengembangan ekstensi profesional Adobe After Effects (CEP) dengan ExtendScript & JavaScript, otomasi motion graphics, dan integrasi model AI Python (TransNetV2 scene detection & YOLOv8).</p>
-            </div>
-            <div class="skill-chips">
-              <span class="tech-tag">Adobe CEP</span>
-              <span class="tech-tag">ExtendScript</span>
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">TransNetV2 AI</span>
-              <span class="tech-tag">YOLOv8 + YuNet</span>
-              <span class="tech-tag">OpenCV</span>
-            </div>
-          </div>
-
-          <!-- Domain 3: Native Mobile Engineering -->
-          <div class="glass-card skill-card reveal reveal-delay-2">
-            <div>
-              <div class="skill-top">
-                <div class="skill-icon-wrapper">
-                  <i class="fa-brands fa-android"></i>
-                </div>
-                <div class="skill-info">
-                  <h4>Native Mobile Engineering</h4>
-                  <span class="skill-domain">Android Java Platform</span>
-                </div>
-              </div>
-              <p class="skill-desc" data-i18n="skill_3_desc">Pengembangan aplikasi Android native menggunakan Java dan Android SDK, integrasi database lokal Room (SQLite) untuk persistensi data offline, dan antarmuka Material Design 3.</p>
-            </div>
-            <div class="skill-chips">
-              <span class="tech-tag">Java</span>
-              <span class="tech-tag">Android SDK</span>
-              <span class="tech-tag">Room DB</span>
-              <span class="tech-tag">SQLite</span>
-              <span class="tech-tag">Material Design 3</span>
-              <span class="tech-tag">Android Studio</span>
-            </div>
-          </div>
-
-          <!-- Domain 4: Database & Development Tools -->
-          <div class="glass-card skill-card reveal reveal-delay-3">
-            <div>
-              <div class="skill-top">
-                <div class="skill-icon-wrapper">
-                  <i class="fa-solid fa-toolbox"></i>
-                </div>
-                <div class="skill-info">
-                  <h4>Database & Tooling</h4>
-                  <span class="skill-domain">Data Management & Workflow</span>
-                </div>
-              </div>
-              <p class="skill-desc" data-i18n="skill_4_desc">Perancangan skema basis data relasional MySQL, optimasi query, version control Git/GitHub untuk kolaborasi tim, dan pengujian API menggunakan Postman.</p>
-            </div>
-            <div class="skill-chips">
-              <span class="tech-tag">MySQL</span>
-              <span class="tech-tag">Git & GitHub</span>
-              <span class="tech-tag">Postman</span>
-              <span class="tech-tag">Composer</span>
-              <span class="tech-tag">XAMPP / Apache</span>
-              <span class="tech-tag">VS Code</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         PROJECTS SECTION (REAL CASE STUDIES)
-         ========================================================================== -->
+    <!-- ========================================================================
+         SECTION 01: PROJECTS (CLEAN 2-UP EDITORIAL SHOWCASE, 4 CATEGORIES)
+         ======================================================================== -->
     <section class="section" id="projects">
       <div class="container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <i class="fa-solid fa-folder-open"></i>
-            <span data-i18n="projects_tag">Selected Works</span>
+        <div class="section-head-split reveal">
+          <div>
+            <span class="section-index">01 / <span data-i18n="projects_tag">PORTOFOLIO</span></span>
+            <h2 class="section-title" data-i18n="projects_title">Daftar Proyek</h2>
           </div>
-          <h2 class="section-title" data-i18n="projects_title">Karya & Studi Kasus</h2>
           <p class="section-desc" data-i18n="projects_desc">
-            Kumpulan proyek nyata yang telah saya kembangkan, mulai dari portal web kedutaan, tool otomasi motion graphics, hingga aplikasi native mobile.
+            Beberapa proyek yang pernah saya kerjakan, mulai dari ekstensi After Effects, aplikasi desktop berbasis Rust, portal web kedutaan, sampai aplikasi Android.
           </p>
         </div>
 
-        <!-- Filter Controls -->
-        <div class="filter-wrapper reveal">
-          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Semua</button>
-          <button class="filter-btn" data-filter="web" data-i18n="filter_web">Web Systems</button>
-          <button class="filter-btn" data-filter="mobile" data-i18n="filter_mobile">Mobile (Android)</button>
-          <button class="filter-btn" data-filter="ui" data-i18n="filter_ui">Desktop & AI Tools</button>
+        <!-- Category Filters (4 Clear Categories) -->
+        <div class="filter-wrapper reveal" role="tablist" aria-label="Filter kategori proyek">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">Semua (8)</button>
+          <button type="button" class="filter-btn" data-filter="desktop" data-i18n="filter_desktop">Aplikasi Desktop (2)</button>
+          <button type="button" class="filter-btn" data-filter="extension" data-i18n="filter_extension">Ekstensi (3)</button>
+          <button type="button" class="filter-btn" data-filter="web" data-i18n="filter_web">Website (2)</button>
+          <button type="button" class="filter-btn" data-filter="mobile" data-i18n="filter_mobile">Aplikasi Mobile (1)</button>
         </div>
 
-        <!-- Projects Grid -->
-        <div class="projects-grid">
-          
-          <!-- Project 1: Schwi (AE Extension & AI Motion Studio) -->
-          <div class="glass-card project-card reveal" data-category="ui" data-card-id="proj-schwi">
+        <!-- 8-Project 2-Up Editorial Grid -->
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- Project 1 (Extension): Schwi v2 -->
+          <article class="project-card reveal" data-category="extension" data-card-id="proj-schwi">
             <div class="project-thumb">
-              <img src="assets/Schwi 1.png" alt="Schwi AE Extension Preview" loading="lazy">
+              <img src="assets/Schwi v2 - Tools & Workflow Grid.png" alt="Schwi v2 AE Extension Preview" width="800" height="500" loading="lazy">
+              <span class="project-version-badge">v3.2.1</span>
               <div class="project-overlay">
-                <a href="#" class="btn btn-primary" data-project-id="proj-schwi" style="font-size: 0.85rem;">
-                  <i class="fa-solid fa-eye"></i> <span data-i18n="btn_detail_overlay">Detail</span>
-                </a>
+                <button type="button" class="btn btn-primary btn-sm" data-project-id="proj-schwi">
+                  <span data-i18n="btn_detail_overlay">Lihat Detail</span>
+                </button>
               </div>
             </div>
             <div class="project-body">
-              <span class="project-category">After Effects Extension & AI Tool</span>
-              <h3 class="project-title">Schwi: Keyframe &amp; AI Motion Studio</h3>
-              <p class="project-desc">Ekstensi canggih untuk Adobe After Effects yang mempercepat workflow motion graphics, otomasi keyframe/comp, dan Character & Scene Studio bertenaga AI.</p>
+              <div class="project-meta-top">
+                <span class="project-category">Ekstensi &bull; After Effects &amp; AI Lokal</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">Schwi v2: Keyframe Utility &amp; AI Motion Studio</h3>
+              <p class="project-desc">Ekstensi pendamping Adobe After Effects all-in-one dengan puluhan otomasi layer, preset, dan keyframe, ditambah studio AI lokal (hapus background, beat sync, depth map 3D, upscale, dan pelacak objek) tanpa cloud.</p>
               <div class="project-tags">
-                <span class="tech-tag">After Effects</span>
+                <span class="tech-tag">Adobe CEP</span>
+                <span class="tech-tag">Rust</span>
                 <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">TransNetV2 AI</span>
-                <span class="tech-tag">YOLOv8</span>
-                <span class="tech-tag">Payhip Product</span>
+                <span class="tech-tag">Local AI</span>
               </div>
               <div class="project-footer">
-                <a href="#" class="project-link-detail" data-project-id="proj-schwi">
-                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <div style="display: flex; gap: 0.4rem;">
-                  <a href="https://payhip.com/b/jtWeK" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Dapatkan di Payhip" title="Dapatkan di Payhip">
-                    <i class="fa-solid fa-cart-shopping"></i>
+                <button type="button" class="project-link-detail" data-project-id="proj-schwi">
+                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <div class="project-icon-links">
+                  <a href="https://payhip.com/b/jtWeK" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Dapatkan Schwi v2 di Payhip" title="Payhip">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
                   </a>
-                  <a href="#" class="btn-icon-only" data-project-id="proj-schwi" aria-label="Modal Detail">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  <a href="https://github.com/EmFaisal-code/Schwi-v2" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Repository GitHub Schwi v2" title="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 2: Education Malaysia Indonesia (Embassy Project) -->
-          <div class="glass-card project-card reveal reveal-delay-1" data-category="web" data-card-id="proj-educationmalaysia">
+          <!-- Project 2 (Extension): Kurv -->
+          <article class="project-card reveal reveal-delay-1" data-category="extension" data-card-id="proj-kurv">
             <div class="project-thumb">
-              <img src="assets/screencapture-educationmalaysia-id-2026-09-05-17_26_04.png" alt="Education Malaysia Indonesia Portal Preview" loading="lazy">
+              <img src="assets/Kurv - Bezier Curve Editor.png" alt="Kurv Curve Graph Extension Preview" width="800" height="500" loading="lazy">
+              <span class="project-version-badge">v1.0.0</span>
               <div class="project-overlay">
-                <a href="#" class="btn btn-primary" data-project-id="proj-educationmalaysia" style="font-size: 0.85rem;">
-                  <i class="fa-solid fa-eye"></i> <span data-i18n="btn_detail_overlay">Detail</span>
-                </a>
+                <button type="button" class="btn btn-primary btn-sm" data-project-id="proj-kurv">
+                  <span data-i18n="btn_detail_overlay">Lihat Detail</span>
+                </button>
               </div>
             </div>
             <div class="project-body">
-              <span class="project-category">Government & Education Portal</span>
-              <h3 class="project-title">Education Malaysia: Kedutaan Besar Malaysia</h3>
-              <p class="project-desc">Portal web resmi Kedutaan Besar Malaysia Jakarta untuk layanan informasi pendidikan tinggi, direktori universitas, beasiswa internasional, dan agenda kegiatan bilateral.</p>
+              <div class="project-meta-top">
+                <span class="project-category">Ekstensi &bull; After Effects &amp; Rust</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">Kurv: Curve Graph &amp; Motion Lab</h3>
+              <p class="project-desc">Ekstensi Adobe After Effects bermesin Rust untuk mengatur kehalusan dan kecepatan animasi secara visual lewat grafik kurva, menerapkan keyframe sekali klik, serta mengakses puluhan preset animasi teks dan objek siap pakai.</p>
               <div class="project-tags">
-                <span class="tech-tag">Government & Embassy</span>
-                <span class="tech-tag">Web Platform</span>
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Adobe CEP</span>
+                <span class="tech-tag">ExtendScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-link-detail" data-project-id="proj-kurv">
+                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <div class="project-icon-links">
+                  <a href="https://github.com/EmFaisal-code/Kurv/releases" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Download Rilis Kurv" title="Download Rilis">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                  </a>
+                  <a href="https://github.com/EmFaisal-code/Kurv" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Repository GitHub Kurv" title="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 (Desktop): Motiq -->
+          <article class="project-card reveal" data-category="desktop" data-card-id="proj-motiq">
+            <div class="project-thumb">
+              <img src="assets/Motiq - Render Studio Batch.png" alt="Motiq AI Video App Preview" width="800" height="500" loading="lazy">
+              <span class="project-version-badge">v0.1.0</span>
+              <div class="project-overlay">
+                <button type="button" class="btn btn-primary btn-sm" data-project-id="proj-motiq">
+                  <span data-i18n="btn_detail_overlay">Lihat Detail</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span class="project-category">Aplikasi Desktop &bull; Windows AI Media</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">Motiq: AI Video Interpolator &amp; Clip Cutter</h3>
+              <p class="project-desc">Aplikasi desktop Windows berbasis Rust dan React untuk membuat gerakan video (anime dan game 3D) jauh lebih halus hingga 300 FPS menggunakan AI lokal, mempertajam resolusi, serta memotong klip 4K dengan cepat.</p>
+              <div class="project-tags">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Tauri v2</span>
+                <span class="tech-tag">React / TS</span>
+                <span class="tech-tag">RIFE AI</span>
+                <span class="tech-tag">libmpv</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-link-detail" data-project-id="proj-motiq">
+                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <div class="project-icon-links">
+                  <a href="https://github.com/EmFaisal-code/Motiq/releases" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Download Rilis Motiq" title="Download Rilis">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                  </a>
+                  <a href="https://github.com/EmFaisal-code/Motiq" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Repository GitHub Motiq" title="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 (Desktop): Studio Download -->
+          <article class="project-card reveal reveal-delay-1" data-category="desktop" data-card-id="proj-studiodownload">
+            <div class="project-thumb">
+              <img src="assets/Studio Download - Format Analyzer.png" alt="Studio Download Desktop App Preview" width="800" height="500" loading="lazy">
+              <span class="project-version-badge">v2.0.0</span>
+              <div class="project-overlay">
+                <button type="button" class="btn btn-primary btn-sm" data-project-id="proj-studiodownload">
+                  <span data-i18n="btn_detail_overlay">Lihat Detail</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span class="project-category">Aplikasi Desktop &bull; Media Engine</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">Studio Download: Desktop Media Engine</h3>
+              <p class="project-desc">Aplikasi desktop Windows berbasis Rust (Tauri v2 &amp; Axum) dan ekstensi Chrome pendamping untuk mengunduh video serta audio hingga 4K/8K dari YouTube, TikTok tanpa watermark, Instagram, hingga streaming lengkap dengan pemotong video visual.</p>
+              <div class="project-tags">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Tauri v2</span>
+                <span class="tech-tag">Axum</span>
+                <span class="tech-tag">Chrome Extension</span>
+                <span class="tech-tag">FFmpeg</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-link-detail" data-project-id="proj-studiodownload">
+                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <div class="project-icon-links">
+                  <a href="https://github.com/EmFaisal-code/Studio-Download/releases" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Download Rilis Studio Download" title="Download Rilis">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                  </a>
+                  <a href="https://github.com/EmFaisal-code/Studio-Download" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Repository GitHub Studio Download" title="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 (Website): Education Malaysia -->
+          <article class="project-card reveal" data-category="web" data-card-id="proj-educationmalaysia">
+            <div class="project-thumb">
+              <img src="assets/screencapture-educationmalaysia-id-2026-09-05-17_26_04.png" alt="Education Malaysia Indonesia Portal Preview" width="800" height="500" loading="lazy">
+              <div class="project-overlay">
+                <button type="button" class="btn btn-primary btn-sm" data-project-id="proj-educationmalaysia">
+                  <span data-i18n="btn_detail_overlay">Lihat Detail</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span class="project-category">Website &bull; Portal Resmi Kedutaan</span>
+                <span class="project-year">Live</span>
+              </div>
+              <h3 class="project-title">Education Malaysia: Kedutaan Besar Malaysia</h3>
+              <p class="project-desc">Portal web resmi Education Malaysia Indonesia di bawah Kedutaan Besar Malaysia Jakarta untuk informasi kuliah di Malaysia, daftar universitas, beasiswa internasional (MIS &amp; MTCP), dan jadwal kegiatan.</p>
+              <div class="project-tags">
                 <span class="tech-tag">Laravel / PHP</span>
                 <span class="tech-tag">MySQL</span>
-                <span class="tech-tag">Live Production</span>
+                <span class="tech-tag">Tailwind CSS</span>
               </div>
               <div class="project-footer">
-                <a href="#" class="project-link-detail" data-project-id="proj-educationmalaysia">
-                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <div style="display: flex; gap: 0.4rem;">
-                  <a href="https://educationmalaysia.id/" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Live Website" title="Kunjungi Web Resmi">
-                    <i class="fa-solid fa-globe"></i>
-                  </a>
-                  <a href="#" class="btn-icon-only" data-project-id="proj-educationmalaysia" aria-label="Modal Detail">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <button type="button" class="project-link-detail" data-project-id="proj-educationmalaysia">
+                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <div class="project-icon-links">
+                  <a href="https://educationmalaysia.id/" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Kunjungi Website Resmi Education Malaysia" title="Website Resmi">
+                    <i class="fa-solid fa-globe" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 3: Calculiverse (Android Native) -->
-          <div class="glass-card project-card reveal reveal-delay-2" data-category="mobile" data-card-id="proj-calculiverse">
+          <!-- Project 6 (Website): CinemahTe -->
+          <article class="project-card reveal reveal-delay-1" data-category="web" data-card-id="proj-cinemahte">
             <div class="project-thumb">
-              <img src="assets/aljabar.png" alt="Calculiverse Android App Preview" loading="lazy">
+              <img src="assets/CinemahTe - Home.png" alt="CinemahTe Production House Preview" width="800" height="500" loading="lazy">
               <div class="project-overlay">
-                <a href="#" class="btn btn-primary" data-project-id="proj-calculiverse" style="font-size: 0.85rem;">
-                  <i class="fa-solid fa-eye"></i> <span data-i18n="btn_detail_overlay">Detail</span>
-                </a>
+                <button type="button" class="btn btn-primary btn-sm" data-project-id="proj-cinemahte">
+                  <span data-i18n="btn_detail_overlay">Lihat Detail</span>
+                </button>
               </div>
             </div>
             <div class="project-body">
-              <span class="project-category">Android Native App</span>
+              <div class="project-meta-top">
+                <span class="project-category">Website &bull; Production House</span>
+                <span class="project-year">Laravel</span>
+              </div>
+              <h3 class="project-title">CinemahTe: Video Production House</h3>
+              <p class="project-desc">Website profil dan katalog layanan untuk rumah produksi video, dilengkapi halaman portofolio, daftar paket layanan, dashboard admin, dan live chat dengan pengunjung.</p>
+              <div class="project-tags">
+                <span class="tech-tag">Laravel / PHP</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Live Chat</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-link-detail" data-project-id="proj-cinemahte">
+                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <span class="status-note">Deployment Pending</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7 (Extension): Pixora -->
+          <article class="project-card reveal" data-category="extension" data-card-id="proj-pixora">
+            <div class="project-thumb">
+              <img src="assets/Screenshot 2026-09-05 191633.png" alt="Pixora TikTok Automation Preview" width="800" height="500" loading="lazy">
+              <div class="project-overlay">
+                <button type="button" class="btn btn-primary btn-sm" data-project-id="proj-pixora">
+                  <span data-i18n="btn_detail_overlay">Lihat Detail</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span class="project-category">Ekstensi Chrome &bull; Creator Utility</span>
+                <span class="project-year">WASM</span>
+              </div>
+              <h3 class="project-title">Pixora: TikTok Automation &amp; Video Shifter</h3>
+              <p class="project-desc">Ekstensi Chrome untuk kreator TikTok yang menggabungkan kompresi video lokal di browser (FFmpeg WASM), pengunduh video dan audio HD tanpa watermark, pemrosesan ulang frame/audio, serta widget analitik akun.</p>
+              <div class="project-tags">
+                <span class="tech-tag">Chrome Extension</span>
+                <span class="tech-tag">FFmpeg WASM</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">H.264</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-link-detail" data-project-id="proj-pixora">
+                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <div class="project-icon-links">
+                  <a href="https://github.com/EmFaisal-code/Pixora-Release" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="GitHub Release Pixora" title="GitHub Release">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8 (Mobile): Calculiverse -->
+          <article class="project-card reveal reveal-delay-1" data-category="mobile" data-card-id="proj-calculiverse">
+            <div class="project-thumb">
+              <img src="assets/aljabar.png" alt="Calculiverse Android App Preview" width="800" height="500" loading="lazy">
+              <div class="project-overlay">
+                <button type="button" class="btn btn-primary btn-sm" data-project-id="proj-calculiverse">
+                  <span data-i18n="btn_detail_overlay">Lihat Detail</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-top">
+                <span class="project-category">Aplikasi Mobile &bull; Android Java</span>
+                <span class="project-year">Java</span>
+              </div>
               <h3 class="project-title">Calculiverse: All-in-One Multi-Calculator</h3>
-              <p class="project-desc">Aplikasi Android serba ada untuk kalkulasi matematika, geometri 2D/3D, aljabar, kesehatan BMI, finansial, dan Room Database untuk bookmark rumus favorit.</p>
+              <p class="project-desc">Aplikasi Android multi-kalkulator untuk hitungan matematika, bangun datar dan ruang (2D/3D), aljabar, BMI kesehatan, finansial, dan konversi satuan, lengkap dengan fitur simpan rumus favorit memakai Room Database.</p>
               <div class="project-tags">
                 <span class="tech-tag">Java</span>
                 <span class="tech-tag">Android SDK</span>
@@ -522,180 +496,133 @@
                 <span class="tech-tag">Material 3</span>
               </div>
               <div class="project-footer">
-                <a href="#" class="project-link-detail" data-project-id="proj-calculiverse">
-                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <div style="display: flex; gap: 0.4rem;">
-                  <a href="https://github.com/EmFaisal-code/Calculiverse" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="GitHub Repository" title="GitHub Repository">
-                    <i class="fa-brands fa-github"></i>
-                  </a>
-                  <a href="#" class="btn-icon-only" data-project-id="proj-calculiverse" aria-label="Modal Detail">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <button type="button" class="project-link-detail" data-project-id="proj-calculiverse">
+                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <div class="project-icon-links">
+                  <a href="https://github.com/EmFaisal-code/Calculiverse" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Repository GitHub Calculiverse" title="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
                   </a>
                 </div>
               </div>
             </div>
+          </article>
+
+        </div>
+
+        <!-- Empty State (R-27 Resilience) -->
+        <div class="projects-empty-state" id="projects-empty-state" hidden>
+          <p data-i18n="projects_empty">Belum ada proyek pada kategori ini.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="projects-reset-filter" data-i18n="projects_reset_filter">Tampilkan Semua Proyek</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 02: CAPABILITIES & STACK (STICKY EDITORIAL LIST, ZERO BOXES)
+         ======================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="split-sticky-layout">
+          <div class="split-sticky-aside reveal">
+            <span class="section-index">02 / <span data-i18n="skills_tag">KEAHLIAN</span></span>
+            <h2 class="section-title" data-i18n="skills_title">Teknologi yang Dipakai</h2>
+            <p class="section-desc" data-i18n="skills_desc">
+              Bahasa pemrograman, framework, dan tool yang rutin saya gunakan di berbagai proyek.
+            </p>
+            <div class="aside-note">
+              <span class="aside-note-label" data-i18n="bento_stack_title">Alur Pengembangan</span>
+              <p data-i18n="bento_stack_desc">
+                Saya terbiasa bekerja dengan Git dan GitHub untuk pengelolaan versi dan rilis otomatis (GitHub Actions), memakai pola MVC pada proyek PHP, menguji endpoint API lewat Postman, serta mengemas aplikasi desktop menjadi installer Windows siap pakai.
+              </p>
+            </div>
           </div>
 
-          <!-- Project 4: CinemahTe (Video Production Platform) -->
-          <div class="glass-card project-card reveal" data-category="web" data-card-id="proj-cinemahte">
-            <div class="project-thumb">
-              <img src="assets/CinemahTe - Home.png" alt="CinemahTe Production House Preview" loading="lazy">
-              <div class="project-overlay">
-                <a href="#" class="btn btn-primary" data-project-id="proj-cinemahte" style="font-size: 0.85rem;">
-                  <i class="fa-solid fa-eye"></i> <span data-i18n="btn_detail_overlay">Detail</span>
-                </a>
-              </div>
-            </div>
-            <div class="project-body">
-              <span class="project-category">Corporate Web Platform</span>
-              <h3 class="project-title">CinemahTe: Video Production House</h3>
-              <p class="project-desc">Platform website video production house dengan etalase karya sinematik, katalog layanan video, admin panel dashboard, dan sistem live chat admin.</p>
-              <div class="project-tags">
-                <span class="tech-tag">Laravel / PHP</span>
-                <span class="tech-tag">MySQL</span>
-                <span class="tech-tag">TailwindCSS</span>
-                <span class="tech-tag">Admin Chat</span>
-              </div>
-              <div class="project-footer">
-                <a href="#" class="project-link-detail" data-project-id="proj-cinemahte">
-                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <div style="display: flex; align-items: center; gap: 0.5rem;">
-                  <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono); display: inline-flex; align-items: center; gap: 4px;">
-                    <i class="fa-solid fa-clock"></i> Deployment Pending
-                  </span>
-                  <a href="#" class="btn-icon-only" data-project-id="proj-cinemahte" aria-label="Modal Detail">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                  </a>
+          <div class="capability-rows">
+            <!-- Row 01 -->
+            <div class="capability-row reveal">
+              <div class="cap-head">
+                <span class="cap-num">01</span>
+                <div>
+                  <h3>PHP &amp; Web Development</h3>
+                  <span class="cap-sub">Backend &amp; Web</span>
                 </div>
               </div>
-            </div>
-          </div>
-
-          <!-- Project 5: Sehat Bersama (Healthcare Web System) -->
-          <div class="glass-card project-card reveal reveal-delay-1" data-category="web" data-card-id="proj-sehatbersama">
-            <div class="project-thumb">
-              <img src="assets/Sehat Bersama - dashboard.png" alt="SehatBersama Healthcare Preview" loading="lazy">
-              <div class="project-overlay">
-                <a href="#" class="btn btn-primary" data-project-id="proj-sehatbersama" style="font-size: 0.85rem;">
-                  <i class="fa-solid fa-eye"></i> <span data-i18n="btn_detail_overlay">Detail</span>
-                </a>
-              </div>
-            </div>
-            <div class="project-body">
-              <span class="project-category">Healthcare Web System</span>
-              <h3 class="project-title">SehatBersama: Layanan Kesehatan</h3>
-              <p class="project-desc">Sistem informasi berbasis web terpadu untuk portal artikel kesehatan, manajemen akun pengguna, modul komentar interaktif, dan basis data MySQL.</p>
-              <div class="project-tags">
-                <span class="tech-tag">CodeIgniter 4</span>
+              <p class="cap-desc" data-i18n="skill_1_desc">
+                Membangun website dan backend PHP menggunakan Laravel dan CodeIgniter 4, perancangan REST API, sistem login, serta tampilan responsif dengan Tailwind CSS dan Bootstrap.
+              </p>
+              <div class="cap-chips">
                 <span class="tech-tag">PHP</span>
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">CodeIgniter 4</span>
                 <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Tailwind CSS</span>
                 <span class="tech-tag">Bootstrap</span>
               </div>
-              <div class="project-footer">
-                <a href="#" class="project-link-detail" data-project-id="proj-sehatbersama">
-                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <div style="display: flex; gap: 0.4rem;">
-                  <a href="https://github.com/EmFaisal-code" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="GitHub Profile">
-                    <i class="fa-brands fa-github"></i>
-                  </a>
-                  <a href="#" class="btn-icon-only" data-project-id="proj-sehatbersama" aria-label="Modal Detail">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                  </a>
-                </div>
-              </div>
             </div>
-          </div>
 
-          <!-- Project 6: Pixora (TikTok Automation & Video Utility) -->
-          <div class="glass-card project-card reveal reveal-delay-2" data-category="ui" data-card-id="proj-pixora">
-            <div class="project-thumb">
-              <img src="assets/Screenshot 2026-09-05 191633.png" alt="Pixora TikTok Automation Preview" loading="lazy">
-              <div class="project-overlay">
-                <a href="#" class="btn btn-primary" data-project-id="proj-pixora" style="font-size: 0.85rem;">
-                  <i class="fa-solid fa-eye"></i> <span data-i18n="btn_detail_overlay">Detail</span>
-                </a>
-              </div>
-            </div>
-            <div class="project-body">
-              <span class="project-category">Creator Tool & Automation Utility</span>
-              <h3 class="project-title">Pixora: TikTok Automation &amp; Video Shifter</h3>
-              <p class="project-desc">Tool utilitas otomasi kreator TikTok dengan FFmpeg WASM kompresi lokal, Mode V5 Anti-Fingerprint Shifter (modifikasi mikro-piksel & audio noise), downloader HD tanpa watermark, dan analitik live.</p>
-              <div class="project-tags">
-                <span class="tech-tag">Browser Extension</span>
-                <span class="tech-tag">FFmpeg WASM</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Video Codec (H.264)</span>
-                <span class="tech-tag">GitHub Release</span>
-              </div>
-              <div class="project-footer">
-                <a href="#" class="project-link-detail" data-project-id="proj-pixora">
-                  <span data-i18n="btn_view_details">Lihat Detail</span> <i class="fa-solid fa-arrow-right"></i>
-                </a>
-                <div style="display: flex; gap: 0.4rem;">
-                  <a href="https://github.com/EmFaisal-code/Pixora-Release" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="GitHub Release" title="GitHub Release">
-                    <i class="fa-brands fa-github"></i>
-                  </a>
-                  <a href="#" class="btn-icon-only" data-project-id="proj-pixora" aria-label="Modal Detail">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         JOURNEY & MILESTONES (AUTHENTIC JUNIOR DEVELOPER JOURNEY)
-         ========================================================================== -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <i class="fa-solid fa-briefcase"></i>
-            <span data-i18n="exp_tag">Pengalaman & Perjalanan</span>
-          </div>
-          <h2 class="section-title" data-i18n="exp_title">Pengalaman & Rekam Jejak</h2>
-          <p class="section-desc" data-i18n="exp_desc">
-            Rekam jejak praktis sebagai Junior Developer dalam merancang, membangun, dan merilis berbagai solusi perangkat lunak nyata.
-          </p>
-        </div>
-
-        <div class="timeline">
-          <!-- Single Authentic Milestone Item -->
-          <div class="timeline-item reveal">
-            <div class="timeline-dot"></div>
-            <div class="glass-card timeline-card">
-              <div class="timeline-header">
+            <!-- Row 02 -->
+            <div class="capability-row reveal reveal-delay-1">
+              <div class="cap-head">
+                <span class="cap-num">02</span>
                 <div>
-                  <h3 class="timeline-role" data-i18n="exp_role">Junior Software Developer</h3>
-                  <span class="timeline-company" data-i18n="exp_company">Fresh Graduate Ilmu Komputer &bull; Web & Android Developer</span>
+                  <h3>Desktop Apps &amp; Extensions</h3>
+                  <span class="cap-sub">Rust, Tauri, Adobe CEP &amp; Chrome</span>
                 </div>
-                <span class="timeline-badge" data-i18n="exp_badge">Lulus Sidang (Wisuda 2025/2026)</span>
               </div>
-              <div class="timeline-body">
-                <p data-i18n="exp_desc_body">
-                  Lulusan baru Ilmu Komputer yang berfokus pada pembangunan solusi perangkat lunak nyata. Menerapkan ilmu rekayasa pemrograman ke dalam berbagai proyek aplikasi web, mobile native, hingga tools AI:
-                </p>
-                <ul>
-                  <li data-i18n="exp_item_1"><strong>Platform Web Kedutaan Malaysia</strong>: Mengembangkan portal resmi <em>Education Malaysia</em> untuk direktori universitas, informasi beasiswa internasional (MIS & MTCP), dan agenda kegiatan bilateral.</li>
-                  <li data-i18n="exp_item_2"><strong>Ekstensi After Effects (Schwi)</strong>: Merancang tool otomasi motion graphics bertenaga AI (TransNetV2 & YOLOv8) dan merilisnya secara mandiri ke platform Payhip.</li>
-                  <li data-i18n="exp_item_3"><strong>Aplikasi Android Native (Calculiverse)</strong>: Membangun aplikasi Android multi-fitur all-in-one dengan persistensi data lokal Room Database dan antarmuka Material 3.</li>
-                  <li data-i18n="exp_item_4"><strong>Sistem Web PHP & MySQL</strong>: Mengembangkan aplikasi web produksi berbasis Laravel (<em>CinemahTe</em>) dan CodeIgniter 4 (<em>SehatBersama</em>) dengan arsitektur MVC dan basis data relasional.</li>
-                </ul>
+              <p class="cap-desc" data-i18n="skill_2_desc">
+                Membuat aplikasi desktop Windows dengan Rust dan Tauri v2, ekstensi Adobe After Effects (CEP &amp; ExtendScript), ekstensi Chrome, serta integrasi FFmpeg dan model AI lokal (ONNX, RIFE, Real-ESRGAN).
+              </p>
+              <div class="cap-chips">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Tauri v2</span>
+                <span class="tech-tag">Adobe CEP</span>
+                <span class="tech-tag">JavaScript / TS</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Python AI</span>
+                <span class="tech-tag">FFmpeg</span>
               </div>
-              <div class="timeline-tags">
-                <span class="tech-tag">PHP (Laravel & CI4)</span>
-                <span class="tech-tag">Android (Java & Room DB)</span>
+            </div>
+
+            <!-- Row 03 -->
+            <div class="capability-row reveal reveal-delay-2">
+              <div class="cap-head">
+                <span class="cap-num">03</span>
+                <div>
+                  <h3>Android Development</h3>
+                  <span class="cap-sub">Native Java</span>
+                </div>
+              </div>
+              <p class="cap-desc" data-i18n="skill_3_desc">
+                Membuat aplikasi Android native menggunakan Java dan Android SDK, penyimpanan data lokal dengan Room Database (SQLite), serta tampilan Material Design 3.
+              </p>
+              <div class="cap-chips">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Android SDK</span>
+                <span class="tech-tag">Room DB</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">Material Design 3</span>
+              </div>
+            </div>
+
+            <!-- Row 04 -->
+            <div class="capability-row reveal reveal-delay-3">
+              <div class="cap-head">
+                <span class="cap-num">04</span>
+                <div>
+                  <h3>Database &amp; Release Tooling</h3>
+                  <span class="cap-sub">Data &amp; Shipping</span>
+                </div>
+              </div>
+              <p class="cap-desc" data-i18n="skill_4_desc">
+                Merancang struktur tabel dan query MySQL, mengelola kode dan rilis dengan Git/GitHub Actions, menguji API lewat Postman, serta membuat installer Windows (NSIS/MSI/Inno Setup).
+              </p>
+              <div class="cap-chips">
                 <span class="tech-tag">MySQL</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">AI Tooling</span>
-                <span class="tech-tag">Bootstrap & Tailwind</span>
+                <span class="tech-tag">Git &amp; GitHub</span>
+                <span class="tech-tag">GitHub Actions</span>
+                <span class="tech-tag">Postman</span>
+                <span class="tech-tag">NSIS / Inno Setup</span>
               </div>
             </div>
           </div>
@@ -703,91 +630,127 @@
       </div>
     </section>
 
-    <!-- ==========================================================================
-         CONTACT SECTION (IMPECCABLE CLEAN 2-COLUMN LAYOUT)
-         ========================================================================== -->
-    <section class="section" id="contact">
+    <!-- ========================================================================
+         SECTION 03: ABOUT SPREAD + 4-CATEGORY PROJECT LEDGER
+         ======================================================================== -->
+    <section class="section" id="about">
       <div class="container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <i class="fa-solid fa-paper-plane"></i>
-            <span data-i18n="contact_tag">Direct Channel</span>
-          </div>
-          <h2 class="section-title" data-i18n="contact_title">Mari Berdiskusi & Terhubung</h2>
-          <p class="section-desc" data-i18n="contact_desc">
-            Tertarik berkolaborasi untuk posisi Junior Developer, proyek pembuatan web/aplikasi, atau sekadar berdiskusi teknis? Kirimkan pesan melalui saluran di bawah.
+        <div class="about-editorial reveal">
+          <span class="section-index">03 / <span data-i18n="about_tag">TENTANG SAYA</span></span>
+          <p class="editorial-statement" data-i18n="bento_bio_p">
+            Saya lulusan Ilmu Komputer dari STTI NIIT I-Tech. Selain mengerjakan sistem web berbasis PHP dan aplikasi Android, saya juga banyak membuat aplikasi desktop dan ekstensi Adobe After Effects dengan Rust karena tertarik mempermudah pekerjaan editing dan pengolahan video.
           </p>
         </div>
 
-        <div class="contact-grid">
-          <!-- Left: Unified Direct Channels Card -->
-          <div class="glass-card contact-box reveal">
-            <h3 class="contact-box-title" data-i18n="contact_box_title">Saluran Komunikasi Langsung</h3>
-            <p class="contact-box-sub" data-i18n="contact_box_sub">Silakan hubungi saya melalui saluran di bawah untuk peluang karir, proyek freelance, atau diskusi teknis.</p>
+        <!-- 3-Column Spec Columns -->
+        <div class="spec-columns reveal">
+          <div class="spec-col">
+            <span class="spec-label" data-i18n="spec_edu_label">PENDIDIKAN</span>
+            <h3 data-i18n="spec_edu_title">STTI NIIT I-Tech</h3>
+            <p data-i18n="spec_edu_desc">Sarjana Ilmu Komputer (S1), sudah lulus.</p>
+          </div>
 
-            <div class="contact-channels-list">
-              <!-- Item 1: Email -->
-              <div class="contact-channel-item">
-                <div class="channel-icon">
-                  <i class="fa-regular fa-envelope"></i>
-                </div>
-                <div class="channel-details">
-                  <span class="channel-label" data-i18n="contact_email_title">Email</span>
-                  <a href="mailto:emfaisal.work@gmail.com" class="channel-value">emfaisal.work@gmail.com</a>
-                </div>
-                <button class="channel-action-btn" id="copy-email-btn" data-email="emfaisal.work@gmail.com" title="Salin Email">
-                  <i class="fa-regular fa-copy"></i> <span data-i18n="contact_btn_copy">Salin</span>
-                </button>
+          <div class="spec-col">
+            <span class="spec-label" data-i18n="bento_status_title">KETERSEDIAAN</span>
+            <h3 data-i18n="bento_status_val">Terbuka untuk Junior &amp; Entry-Level</h3>
+            <p data-i18n="bento_status_p">Terbuka untuk posisi Junior Developer, Web/Backend Developer (PHP), Software Developer, maupun pekerjaan freelance pembuatan web atau aplikasi desktop.</p>
+          </div>
+
+          <div class="spec-col">
+            <span class="spec-label" data-i18n="bento_core_title">KEBIASAAN KERJA</span>
+            <ul class="spec-list">
+              <li data-i18n="bento_value_1">Fokus pada aplikasi yang ringan, cepat, dan hemat RAM</li>
+              <li data-i18n="bento_value_2">Rilis siap pakai (installer 1-klik &amp; auto-update GitHub)</li>
+              <li data-i18n="bento_value_3">Struktur kode rapi dengan MVC dan version control Git</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4-Category Track Record Ledger -->
+        <div class="ledger-block reveal" id="experience">
+          <div class="ledger-header">
+            <h2 class="ledger-title" data-i18n="exp_title">Pengalaman Proyek</h2>
+            <span class="ledger-badge" data-i18n="exp_badge">Lulusan Ilmu Komputer</span>
+          </div>
+
+          <div class="ledger-rows">
+            <div class="ledger-row">
+              <span class="ledger-cat" data-i18n="exp_cat_1">Website</span>
+              <div class="ledger-content" data-i18n="exp_item_1">
+                <strong>Education Malaysia &amp; CinemahTe</strong>: Membangun portal resmi Education Malaysia di bawah Kedutaan Besar Malaysia Jakarta (daftar universitas, beasiswa MIS &amp; MTCP, jadwal acara) serta website profil, katalog layanan, dan live chat admin untuk rumah produksi video CinemahTe menggunakan Laravel dan MySQL.
               </div>
+            </div>
 
-              <!-- Item 2: WhatsApp -->
-              <div class="contact-channel-item">
-                <div class="channel-icon">
-                  <i class="fa-brands fa-whatsapp"></i>
-                </div>
-                <div class="channel-details">
-                  <span class="channel-label" data-i18n="contact_wa_title">WhatsApp</span>
-                  <a href="https://wa.me/628990718834" target="_blank" rel="noopener noreferrer" class="channel-value">+62 899-071-8834</a>
-                </div>
-                <a href="https://wa.me/628990718834" target="_blank" rel="noopener noreferrer" class="channel-action-btn" title="Chat via WhatsApp">
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i> <span>Chat</span>
-                </a>
+            <div class="ledger-row">
+              <span class="ledger-cat" data-i18n="exp_cat_2">Aplikasi Desktop</span>
+              <div class="ledger-content" data-i18n="exp_item_2">
+                <strong>Motiq &amp; Studio Download</strong>: Membangun aplikasi desktop Windows dengan Rust dan Tauri v2 untuk interpolasi video AI hingga 300 FPS, pemotong klip 4K berbasis GPU (libmpv), serta pengunduh media 4K/8K dengan pemotong video visual yang dirilis di GitHub Releases.
               </div>
+            </div>
 
-              <!-- Item 3: Location -->
-              <div class="contact-channel-item">
-                <div class="channel-icon">
-                  <i class="fa-solid fa-location-dot"></i>
-                </div>
-                <div class="channel-details">
-                  <span class="channel-label" data-i18n="contact_loc_title">Lokasi Domisili</span>
-                  <span class="channel-value-static" data-i18n="contact_loc_val">Pasar Minggu, Jakarta Selatan, Indonesia</span>
-                </div>
+            <div class="ledger-row">
+              <span class="ledger-cat" data-i18n="exp_cat_3">Ekstensi</span>
+              <div class="ledger-content" data-i18n="exp_item_3">
+                <strong>Schwi v2, Kurv &amp; Pixora</strong>: Mengembangkan ekstensi Adobe After Effects (Adobe CEP, Rust, AI lokal) untuk otomasi motion graphics dan editor kurva animasi, serta ekstensi Chrome (FFmpeg WASM) untuk kreator TikTok yang dirilis di GitHub Releases dan Payhip.
               </div>
+            </div>
 
-              <!-- Item 4: Social Profiles -->
-              <div class="contact-channel-item">
-                <div class="channel-icon">
-                  <i class="fa-solid fa-network-wired"></i>
-                </div>
-                <div class="channel-details">
-                  <span class="channel-label" data-i18n="contact_socials_title">Profil & Portofolio Online</span>
-                  <div class="channel-socials">
-                    <a href="https://github.com/EmFaisal-code" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/em-faisal/" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://www.instagram.com/faisal.otk/" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                  </div>
-                </div>
+            <div class="ledger-row">
+              <span class="ledger-cat" data-i18n="exp_cat_4">Aplikasi Mobile</span>
+              <div class="ledger-content" data-i18n="exp_item_4">
+                <strong>Calculiverse (Android)</strong>: Membuat aplikasi Android multi-kalkulator berbasis Java dengan penyimpanan rumus favorit offline menggunakan Room Database dan antarmuka Material 3.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 04: CONTACT
+         ======================================================================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-lead-col reveal">
+            <span class="section-index">04 / <span data-i18n="contact_tag">KONTAK</span></span>
+            <h2 class="contact-big-title" data-i18n="contact_title">Hubungi Saya</h2>
+            <p class="contact-lead-desc" data-i18n="contact_desc">
+              Sedang mencari Junior Developer, butuh bantuan proyek web atau aplikasi, atau ingin berdiskusi soal teknis? Silakan hubungi saya langsung.
+            </p>
+
+            <div class="direct-email-block">
+              <a href="mailto:emfaisal.work@gmail.com" class="direct-email-link">emfaisal.work@gmail.com</a>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-email="emfaisal.work@gmail.com">
+                <i class="fa-regular fa-copy" aria-hidden="true"></i> <span data-i18n="contact_btn_copy">Salin</span>
+              </button>
+            </div>
+
+            <div class="contact-meta-list">
+              <a href="https://wa.me/628990718834" target="_blank" rel="noopener noreferrer" class="contact-row-link">
+                <span class="contact-row-label">WhatsApp</span>
+                <span class="contact-row-val">+62 899-071-8834 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+              </a>
+              <a href="https://github.com/EmFaisal-code" target="_blank" rel="noopener noreferrer" class="contact-row-link">
+                <span class="contact-row-label">GitHub</span>
+                <span class="contact-row-val">github.com/EmFaisal-code <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+              </a>
+              <a href="https://www.linkedin.com/in/em-faisal/" target="_blank" rel="noopener noreferrer" class="contact-row-link">
+                <span class="contact-row-label">LinkedIn</span>
+                <span class="contact-row-val">linkedin.com/in/em-faisal <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+              </a>
+              <div class="contact-row-static">
+                <span class="contact-row-label" data-i18n="contact_loc_title">Lokasi</span>
+                <span class="contact-row-val" data-i18n="contact_loc_val">Pasar Minggu, Jakarta Selatan, Indonesia</span>
               </div>
             </div>
           </div>
 
-          <!-- Right: Sleek Form Card -->
-          <div class="glass-card contact-box reveal reveal-delay-1">
-            <h3 class="contact-box-title" data-i18n="contact_form_title">Kirim Pesan Langsung</h3>
-            <p class="contact-box-sub" data-i18n="contact_form_sub">Tinggalkan pesan Anda di sini dan saya akan membalasnya secepat mungkin.</p>
+          <div class="contact-form-card reveal reveal-delay-1">
+            <h3 class="form-card-title" data-i18n="contact_form_title">Kirim Pesan lewat Email</h3>
+            <p class="form-card-sub" data-i18n="contact_form_sub">Isi pesan di bawah, lalu tombol kirim akan membuka aplikasi email Anda dengan isi pesan yang sudah terisi otomatis.</p>
 
-            <form id="contact-form" class="contact-form">
+            <form id="contact-form" class="contact-form" novalidate>
               <div class="form-row">
                 <div class="form-group">
                   <label for="form-name" data-i18n="form_name">Nama Lengkap</label>
@@ -801,17 +764,19 @@
               </div>
 
               <div class="form-group">
-                <label for="form-subject" data-i18n="form_subject">Subjek Diskusi</label>
-                <input type="text" id="form-subject" class="form-control" placeholder="Peluang Karir / Diskusi Proyek" data-i18n-placeholder="form_subject_ph" required>
+                <label for="form-subject" data-i18n="form_subject">Subjek</label>
+                <input type="text" id="form-subject" class="form-control" placeholder="Lowongan Kerja / Proyek / Diskusi" data-i18n-placeholder="form_subject_ph" required>
               </div>
 
               <div class="form-group">
-                <label for="form-message" data-i18n="form_message">Pesan Anda</label>
-                <textarea id="form-message" class="form-control" rows="4" placeholder="Jelaskan pesan atau kebutuhan Anda di sini..." data-i18n-placeholder="form_message_ph" required></textarea>
+                <label for="form-message" data-i18n="form_message">Pesan</label>
+                <textarea id="form-message" class="form-control" rows="4" placeholder="Tulis pesan Anda di sini..." data-i18n-placeholder="form_message_ph" required></textarea>
               </div>
 
-              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 0.5rem;">
-                <i class="fa-regular fa-paper-plane"></i> <span data-i18n="form_submit">Kirim Pesan</span>
+              <p class="form-error-msg" id="form-error-msg" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span data-i18n="form_submit">Kirim via Email</span>
               </button>
             </form>
           </div>
@@ -820,41 +785,21 @@
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand-group">
-          <div class="footer-brand">
-            <div class="brand-badge">F</div>
-            <span class="footer-brand-name">Faisal</span>
-            <span class="footer-brand-role">/ software developer</span>
-          </div>
-          <p class="footer-bio" data-i18n="footer_bio">
-            Junior Software Developer & Fresh Graduate Ilmu Komputer berfokus pada ekosistem web PHP, aplikasi Android native, dan otomasi tools After Effects bertenaga AI.
-          </p>
-        </div>
-
-        <div class="footer-nav-col">
-          <div class="footer-nav-links">
-            <a href="#hero" data-i18n="nav_home">Beranda</a>
-            <a href="#about" data-i18n="nav_about">Tentang</a>
-            <a href="#skills" data-i18n="nav_skills">Keahlian</a>
-            <a href="#projects" data-i18n="nav_projects">Proyek</a>
-            <a href="#experience" data-i18n="nav_experience">Pengalaman</a>
-            <a href="#contact" data-i18n="nav_contact">Kontak</a>
-          </div>
-          <div class="footer-socials">
-            <a href="https://github.com/EmFaisal-code" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/em-faisal/" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://www.instagram.com/faisal.otk/" target="_blank" rel="noopener noreferrer" class="btn-icon-only" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          </div>
-        </div>
+  <!-- Minimal Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-mark" aria-hidden="true">MF</span>
+        <span data-i18n="footer_rights">&copy; 2026 Muhamad Faisal.</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <span data-i18n="footer_location_tag">Pasar Minggu, Jakarta Selatan</span>
       </div>
 
-      <div class="footer-bottom">
-        <span data-i18n="footer_rights">&copy; 2026 Faisal. Hak cipta dilindungi.</span>
-        <span data-i18n="footer_location_tag">Pasar Minggu, Jakarta Selatan &bull; Built with Clean Code &amp; High Performance</span>
+      <div class="footer-right">
+        <a href="#projects" data-i18n="nav_projects">Proyek</a>
+        <a href="#skills" data-i18n="nav_skills">Keahlian</a>
+        <a href="#about" data-i18n="nav_about">Tentang</a>
+        <a href="cv.html" target="_blank" rel="noopener noreferrer" data-i18n="nav_resume">Unduh CV</a>
       </div>
     </div>
   </footer>
@@ -862,28 +807,27 @@
   <!-- ==========================================================================
        PROJECT DETAIL MODAL & SCREENSHOT VIEWER
        ========================================================================== -->
-  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
-    <div class="modal-content glass-card">
-      <button class="modal-close" id="modal-close-btn" aria-label="Tutup Dialog">
-        <i class="fa-solid fa-xmark"></i>
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Tutup Dialog">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
       </button>
 
       <!-- Banner / Screenshot Viewer with Navigation -->
       <div class="modal-banner modal-banner-wrapper" id="modal-banner-stage">
         <img src="" alt="Project Screenshot Preview" id="modal-project-img" class="modal-banner-img">
-        
-        <button class="modal-banner-nav modal-nav-btn prev" id="modal-prev-btn" aria-label="Screenshot Sebelumnya">
-          <i class="fa-solid fa-chevron-left"></i>
+
+        <button type="button" class="modal-banner-nav modal-nav-btn prev" id="modal-prev-btn" aria-label="Screenshot Sebelumnya">
+          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
         </button>
-        <button class="modal-banner-nav modal-nav-btn next" id="modal-next-btn" aria-label="Screenshot Selanjutnya">
-          <i class="fa-solid fa-chevron-right"></i>
+        <button type="button" class="modal-banner-nav modal-nav-btn next" id="modal-next-btn" aria-label="Screenshot Selanjutnya">
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
         </button>
 
         <div class="modal-banner-badges">
           <span class="modal-img-counter" id="modal-img-counter">1 / 1</span>
-
-          <button class="modal-zoom-btn" id="modal-zoom-btn" aria-label="Perbesar Layar Penuh">
-            <i class="fa-solid fa-expand"></i> <span data-i18n="modal_zoom_btn">Perbesar</span>
+          <button type="button" class="modal-zoom-btn" id="modal-zoom-btn" aria-label="Perbesar Layar Penuh">
+            <i class="fa-solid fa-expand" aria-hidden="true"></i> <span data-i18n="modal_zoom_btn">Perbesar</span>
           </button>
         </div>
       </div>
@@ -891,35 +835,38 @@
       <!-- Screenshot Thumbnail Selector -->
       <div class="modal-gallery modal-gallery-strip" id="modal-project-gallery"></div>
 
+      <!-- Active Screenshot Caption -->
+      <div class="modal-caption" id="modal-screenshot-caption" style="display: none;"></div>
+
       <!-- Body Details -->
       <div class="modal-body modal-inner">
         <div class="modal-header-meta">
           <span class="project-category" id="modal-project-category">Category</span>
           <h2 class="modal-title" id="modal-project-title">Project Title</h2>
         </div>
-        
+
         <p class="modal-desc" id="modal-project-desc">Detailed project overview...</p>
 
         <div class="modal-section-group">
           <h4 class="modal-section-title">
-            <i class="fa-solid fa-list-check"></i> <span data-i18n="modal_features_title">Fitur & Implementasi:</span>
+            <span data-i18n="modal_features_title">Fitur Utama:</span>
           </h4>
           <ul class="modal-features-list" id="modal-project-features"></ul>
         </div>
 
         <div class="modal-section-group">
           <h4 class="modal-section-title">
-            <i class="fa-solid fa-code"></i> <span data-i18n="modal_tech_title">Teknologi yang Digunakan:</span>
+            <span data-i18n="modal_tech_title">Teknologi:</span>
           </h4>
           <div class="tags-cloud" id="modal-project-tags"></div>
         </div>
 
         <div class="modal-actions" id="modal-project-actions">
           <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-demo-btn">
-            <i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="btn_live_demo">Kunjungi Web</span>
+            <span data-i18n="btn_live_demo">Kunjungi Web</span>
           </a>
-          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="modal-github-btn">
-            <i class="fa-brands fa-github"></i> <span data-i18n="btn_source_code">Source Code</span>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="modal-github-btn">
+            <i class="fa-brands fa-github" aria-hidden="true"></i> <span data-i18n="btn_source_code">Source Code</span>
           </a>
         </div>
       </div>
@@ -928,14 +875,14 @@
 
   <!-- Lightbox Modal for Fullscreen Zoom -->
   <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true">
-    <button class="lightbox-close" id="lightbox-close-btn" aria-label="Tutup Fullscreen">
-      <i class="fa-solid fa-xmark"></i>
+    <button type="button" class="lightbox-close" id="lightbox-close-btn" aria-label="Tutup Fullscreen">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
     </button>
     <img src="" alt="Fullscreen Screenshot Preview" id="lightbox-img">
   </div>
 
   <!-- Toast Container -->
-  <div class="toast-container" id="toast-container"></div>
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
